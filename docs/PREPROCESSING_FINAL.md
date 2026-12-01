@@ -1,3 +1,5 @@
+> **Evidence update - 1 December 2026:** This is a historical stage report. The project owner confirms that the original run outputs and reference-check records are no longer available. Quantitative statements and earlier "verified/reviewed" headings record prior reported results; they are not independently reverified in the current repository audit. Later-stage progress supersedes historical pending-stage statements. See [current evidence status](final/REPRODUCIBILITY_AND_DATA.md).
+
 # NA12878 WGS Training Data — Preprocessing Results
 
 **Project status:** Raw-read QC, adapter review, Trimmomatic preprocessing and post-trimming FastQC comparison complete. Reference validation and alignment remain pending.

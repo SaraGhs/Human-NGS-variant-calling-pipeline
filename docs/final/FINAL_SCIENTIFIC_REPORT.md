@@ -1,4 +1,7 @@
-# Human NGS Variant Calling — Scientific Report
+# Human NGS Variant Calling - Historical Scientific Report
+
+
+> **Current evidence status - 1 December 2026:** The original analysis outputs and reference-check records are no longer available. All numerical results below are retained historical reported results. The current review checked summary arithmetic and utility tests but did not independently verify the underlying sequencing or benchmark measurements. This note supersedes the former publication-pending status without asserting scientific revalidation.
 
 ## Project Overview
 
@@ -78,5 +81,5 @@ quality, and GIAB benchmarking reports in docs/.
 
 ## Status
 
-Scientific analyses complete for the defined project.
-Reproducibility and publication audit pending.
+Historical analysis reports retained; evidence-limited publication status documented.
+Original output verification remains unavailable. No new scientific rerun was performed.
